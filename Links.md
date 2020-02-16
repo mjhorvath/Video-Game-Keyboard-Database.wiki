@@ -1,4 +1,3 @@
-## Links
 On this page I will keep a list of online discussions that are useful to this 
 project.
 
