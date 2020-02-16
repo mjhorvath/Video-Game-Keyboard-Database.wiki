@@ -1,5 +1,3 @@
-## Other Formats
-
 I have created templates for MediaWiki wikis that do basically the same thing 
 as the charts available on this site. You can find templates as well as 
 instructions on how to use them at 
