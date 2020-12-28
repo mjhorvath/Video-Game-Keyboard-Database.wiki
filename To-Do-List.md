@@ -2,42 +2,42 @@
 * "Browserstack.com" allows FOSS projects free access to their services. I need 
   to create an account there and periodically check the site for problems.
 * Double-check to make sure whether stored procedures have been (re-)enabled on 
-  my hosted Web server following the hosting company's Winter holiday update.
-* Commands should have "keygroup_id" applied to them as well, even if I do not 
-  display the colors. [Ed. this will be a time-consuming thing to retroactively 
-  fix. Haven't decided yet whether the submission form should complain or not.]
+  my (hosted) Web server following the hosting company's winter holiday update.
 * There are still missing "group" IDs for many SHIFT, CTRL, ALT, etc. bindings. 
   [Ed. this will be a time-consuming thing to retroactively fix. The submission 
-  form does complain about this in some instances.]
+  form does complain about this in some instances, however.]
 * The submission form needs to remember which bindings were gotten straight 
   from the database (and therefore should retain their original primary key 
   IDs) and which bindings were newly added by users (and therefore require NULL 
   primary key IDs). This applies to regular key bindings as well as combos/mice.
+  [Ed. I don't recall why this was important. Currently, when updating an 
+  existing set of bindings, I delete them and then re-add them as if they were 
+  all new.]
 
 ### Submission Form
 * Continue developing the "TSV Pane" of the submission form, and permit 
   users to alter or update the keyboard bindings directly using it.
+  [Ed. this pane has been renamed "SQL pane", and now displays SQL code. I want 
+  to re-add the TSV stuff so that the user has the option to view both types of 
+  code, however.]
 * There needs to be more indication on the submission page that there is a 
   "Help Pane" as well as a "TSV Pane".
 * Users should maybe be able to enter text directly onto the keyboard diagram 
   on the submission form. Have to think this through, as things could get very 
   messy.
+  [Ed. I could make the vertical input table pop up to the side of each key, 
+  thereby eliminating the need for the sidebar.]
 * Need to create a form for users to create and submit new keyboard layouts 
   with. Or, support layout scripts generated using other software such as 
   [Keyboard Layout Editor](http://www.keyboard-layout-editor.com/). Or, I could 
-  write a desktop application for this.
+  write a desktop application for this. Or, I could create a spreadsheet for 
+  this.
 * Need to switch to using something other than JavaScript alert boxes for 
   providing users with feedback. Alert boxes can be disabled by users in some 
-  browsers, which will break the form. Custom alert boxes could also be made 
-  prettier than the typical JavaScript alert box. (Thought this varies from 
-  browser to browser.)
-* On the submission form, replace the "X" icon in the tool bar with arrows 
-  pointing left and right.
-* Need to add instructions to the effect that the SHIFT, ALT, etc. commands may 
-  require colors assigned to them, but these colors will not necessarily be 
-  displayed in the chart. (At least, in the current version of the chart.) 
-  [Ed. A pop-up warning does actually get spawned when this happens. Is the 
-  single pop-up sufficient warning?]
+  browsers, which may break the form. Custom HTML alert boxes could also be 
+  made to look prettier than typical JavaScript alert boxes.
+* On the submission form, replace the "X" icon in the toolbar with plus and 
+  minus icons.
 * Should make the size of the left pane adjustable and make the text input form 
   fields shrink and grow with the size of the pane.
 * Link to the Excel sheet directly from the submission form, so that those who 
@@ -546,3 +546,11 @@
   parameters in a pinch if I need to.
 * The "non" color needs to once again be removed from the database. Adding it 
   to the database was a mistake in the first place.
+* Commands should have "keygroup_id" applied to them as well, even if I do not 
+  display the colors. [Ed. this will be a time-consuming thing to retroactively 
+  fix. Haven't decided yet whether the submission form should complain or not.]
+* Need to add instructions to the effect that the SHIFT, ALT, etc. commands may 
+  require colors assigned to them, but these colors will not necessarily be 
+  displayed in the chart.
+  [Ed. A pop-up warning does actually get spawned when this happens currently. 
+  Is a single pop-up alert sufficient warning?]
