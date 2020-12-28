@@ -1,4 +1,4 @@
-This list is probably out of date.
+This list may be out of date.
 
 ### Highest Priority
 * "Browserstack.com" allows FOSS projects free access to their services. I need 
