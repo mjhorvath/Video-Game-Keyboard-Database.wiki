@@ -2,7 +2,7 @@ This list may be out of date.
 
 ### Highest Priority
 * "Browserstack.com" allows FOSS projects free access to their services. I need 
-  to create an account there and periodically check the site for problems.
+  to create an account there and periodically check the site design for problems.
 * Double-check to make sure whether stored procedures have been (re-)enabled on 
   my (hosted) Web server following the hosting company's winter holiday update.
 * There are still missing "group" IDs for many SHIFT, CTRL, ALT, etc. bindings. 
