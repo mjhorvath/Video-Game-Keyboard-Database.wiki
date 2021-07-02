@@ -1,3 +1,10 @@
 Welcome to the Video Game Keyboard Diagrams wiki!
 
-There is a list of articles to the right of this page.
+* [Home]
+* [Contributing]
+* [Credits]
+* [Instructions]
+* [Links]
+* [Other Formats]
+* [Printing Tips]
+* [To Do List]
